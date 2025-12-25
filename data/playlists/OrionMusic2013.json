@@ -1,0 +1,13 @@
+{
+  "name": "Orion Music + More 2013",
+  "description": "Playlist with videos from Orion Music + More (2013).",
+  "thumbnail": "https://i.ytimg.com/vi/bcVI7FXEi-E/hqdefault.jpg",
+  "videos": [
+    { "title": "dehaan: Hit the Lights & Phantom Lord (Detroit, MI - June 8, 2013)", "id": "bcVI7FXEi-E", "duration": 807, "year": 2013 },
+    { "title": "Metallica: Robert Trujillo vs. Orion Music + More (Detroit, MI - June 8 & 9, 2013)", "id": "Fz5FhVVhSxM", "duration": 1495, "year": 2013 },
+    { "title": "Metallica - Blackened (Live at Orion Music + More 2013)", "id": "iXsRHgNhRR0", "duration": 364, "year": 2013 },
+    { "title": "Metallica - For Whom the Bell Tolls (Live at Orion Music + More 2013)", "id": "VzEqM3da16E", "duration": 254, "year": 2013 },
+    { "title": "Metallica - Harvester of Sorrow (Live at Orion Music + More 2013)", "id": "iJ71AVeweC8", "duration": 475, "year": 2013 },
+    { "title": "Metallica: Carpe Diem Baby & The Day That Never Comes (Detroit, MI - June 8, 2013)", "id": "m7e6RRtAZkw", "duration": 1490, "year": 2013 }
+  ]
+}

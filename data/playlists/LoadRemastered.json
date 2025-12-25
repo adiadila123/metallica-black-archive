@@ -1,0 +1,31 @@
+{
+  "name": "Load (Remastered) – Music Videos",
+  "description": "Official playlist with remastered music videos from the Load album.",
+  "thumbnail": "https://cdn.media.amplience.net/i/metallica/load-album_hero?fmt=auto",
+  "videos": [
+    {
+      "title": "Until It Sleeps",
+      "id": "eRV9uPr4Dz4",
+      "duration": null,
+      "year": 1996
+    },
+    {
+      "title": "Hero of the Day",
+      "id": "CBJey2dkiAI",
+      "duration": null,
+      "year": 1996
+    },
+    {
+      "title": "Mama Said",
+      "id": "4FKYsUEuvIo",
+      "duration": null,
+      "year": 1996
+    },
+    {
+      "title": "King Nothing",
+      "id": "V5j8lz4oD4Q",
+      "duration": null,
+      "year": 1996
+    }
+  ]
+}

@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- ==========================================================================
+         METALLICA | THE BLACK ARCHIVE
+         A definitive Metallica fan experience website
+         Developed with modern web technologies
+         ========================================================================== -->
+    
+    <!-- Character encoding and viewport settings -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="The Black Archive - A definitive Metallica fan experience. Explore official music videos, live performances, lyric videos, playlists, and tour dates.">
+    <meta name="keywords" content="Metallica, metal, music, live performances, official videos, lyric videos, playlists, tour dates, Black Archive, fan experience">
+    <meta name="author" content="The Black Archive">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#050505">
+    
+    <!-- Open Graph / Social Media Meta Tags for Facebook and LinkedIn -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://metallica-black-archive.space.minimax.io/">
+    <meta property="og:title" content="METALLICA | The Black Archive">
+    <meta property="og:description" content="A definitive Metallica fan experience. Explore official music videos, live performances, lyric videos, playlists, and tour dates.">
+    <meta property="og:image" content="https://metallica-black-archive.space.minimax.io/assets/images/metallica-logo.jpg">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="METALLICA | The Black Archive">
+    <meta name="twitter:description" content="A definitive Metallica fan experience. Explore official music videos, live performances, and more.">
+    <meta name="twitter:image" content="https://metallica-black-archive.space.minimax.io/assets/images/metallica-logo.jpg">
+    
+    <!-- Canonical URL and Resource Links -->
+    <link rel="canonical" href="https://metallica-black-archive.space.minimax.io/">
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="sitemap.xml">
+    <link rel="robots" type="text/plain" title="robots.txt" href="robots.txt">
+    
+    <!-- Favicon and App Icons -->
+    <link rel="icon" type="image/jpeg" href="assets/images/metallica-logo.jpg">
+    <link rel="apple-touch-icon" href="assets/images/metallica-logo.jpg">
+    
+    <!-- JSON-LD Structured Data for Enhanced SEO (Schema.org) -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Metallica | The Black Archive",
+        "description": "A definitive Metallica fan experience featuring official music videos, live performances, lyric videos, playlists, and tour dates.",
+        "url": "https://metallica-black-archive.space.minimax.io/",
+        "author": {
+            "@type": "Organization",
+            "name": "The Black Archive",
+            "url": "https://metallica-black-archive.space.minimax.io/"
+        },
+        "about": {
+            "@type": "Thing",
+            "name": "Metallica",
+            "description": "American heavy metal band"
+        },
+        "keywords": "Metallica, metal, music, live performances, official videos, lyric videos, playlists, tour dates"
+    }
+    </script>
+    
+    <!-- Page Title -->
+    <title>METALLICA | The Black Archive</title>
+    
+    <!-- Google Fonts Preconnect -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Metal+Mania&family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- ========================================================================
+         ACCESSIBILITY: Skip Navigation Link
+         Allows keyboard users to skip directly to main content
+         ======================================================================== -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <!-- ========================================================================
+         CUSTOM CURSOR
+         Decorative cursor elements with animations (hidden from screen readers)
+         ======================================================================== -->
+    <div class="cursor" role="presentation" aria-hidden="true"></div>
+    <div class="cursor-follower" role="presentation" aria-hidden="true"></div>
+
+    <!-- ========================================================================
+         NOISE OVERLAY
+         Subtle texture overlay for visual atmosphere
+         ======================================================================== -->
+    <div class="noise-overlay"></div>
+
+    <!-- ========================================================================
+         LOADING SCREEN
+         Initial loading animation displayed while data is fetched
+         ======================================================================== -->
+    <div class="loader">
+        <div class="loader-content">
+            <div class="loader-logo">METALLICA</div>
+            <div class="loader-bar"></div>
+        </div>
+    </div>
+
+    <!-- ========================================================================
+         MAIN NAVIGATION
+         Responsive navigation with desktop menu and mobile hamburger
+         ======================================================================== -->
+    <nav class="nav" role="navigation" aria-label="Main navigation">
+        <!-- Logo -->
+        <a href="#" class="nav-logo" aria-label="Metallica Home">M</a>
+        
+        <!-- Desktop Menu -->
+        <ul class="nav-menu" role="menubar">
+            <li role="none"><a href="#home" role="menuitem">Home</a></li>
+            <li role="none"><a href="#the-pit" role="menuitem">Videos</a></li>
+            <li role="none"><a href="#playlists" role="menuitem">Playlists</a></li>
+            <li role="none"><a href="#statistics" role="menuitem">Power Performance</a></li>
+            <li role="none"><a href="#featured" role="menuitem">Featured Track</a></li>
+            <li role="none"><a href="#tour" role="menuitem">Tour</a></li>
+        </ul>
+
+        <!-- Site Search -->
+        <div class="site-search" role="search">
+            <input
+                    id="siteSearchInput"
+                    type="search"
+                    placeholder="Search videos, playlists, tour…"
+                    aria-label="Search site"
+                    autocomplete="off"
+            />
+            <div id="siteSearchResults" class="site-search-results" aria-live="polite"></div>
+        </div>
+        
+        <!-- Mobile Menu Toggle Button -->
+        <button class="menu-toggle" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="mobile-menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+
+    <!-- ========================================================================
+         MOBILE MENU
+         Full-screen navigation menu for mobile devices
+         ======================================================================== -->
+    <div class="mobile-menu" id="mobile-menu" role="navigation" aria-label="Mobile navigation">
+        <a href="#home">Home</a>
+        <a href="#the-pit">Videos</a>
+        <a href="#playlists">Playlists</a>
+        <a href="#statistics">Power Performance</a>
+        <a href="#featured">Featured Track</a>
+        <a href="#tour">Tour</a>
+    </div>
+
+    <!-- ========================================================================
+         HERO SECTION
+         Main landing section with background video and statistics
+         ======================================================================== -->
+    <section class="hero" id="home" role="banner" aria-label="Hero section">
+        <!-- Background Video -->
+        <div class="hero-video-bg">
+            <iframe 
+                id="heroVideo"
+                src=""
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen>
+            </iframe>
+        </div>
+        
+        <!-- Dark Overlay for Readability -->
+        <div class="hero-video-overlay"></div>
+        
+        <!-- Particle Effects Container -->
+        <div class="hero-particles" id="particles"></div>
+        
+        <!-- Hero Content -->
+        <div class="hero-content">
+            <img src="assets/images/metallica-logo.jpg" alt="Metallica Logo" class="hero-logo">
+            <p class="hero-subtitle">The Black Archive</p>
+            
+            <!-- Animated Statistics Display -->
+            <div class="hero-stats">
+                <div class="hero-stat">
+                    <div class="hero-stat-value" id="heroVideos">0</div>
+                    <div class="hero-stat-label">Videos</div>
+                </div>
+                <div class="hero-stat">
+                    <div class="hero-stat-value" id="heroViews">0</div>
+                    <div class="hero-stat-label">Views</div>
+                </div>
+                <div class="hero-stat">
+                    <div class="hero-stat-value" id="heroDuration">0</div>
+                    <div class="hero-stat-label">Minutes of Music</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Scroll Indicator -->
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ========================================================================
+         MAIN CONTENT AREA
+         Primary content wrapped in main landmark for accessibility
+         ======================================================================== -->
+    <main id="main-content">
+        
+        <!-- ====================================================================
+             THE PIT SECTION
+             Video gallery showcasing live performances
+             ==================================================================== -->
+        <section class="the-pit" id="the-pit" role="region" aria-labelledby="pit-title">
+            <div class="section-header reveal">
+                <h2 id="pit-title" class="section-title">The Pit</h2>
+                <p class="section-subtitle">Raw Crowd Energy</p>
+            </div>
+            <div class="video-grid" id="videoGrid"></div>
+            <div class="pagination" id="videoPagination"></div>
+        </section>
+
+        <!-- ====================================================================
+             PLAYLISTS SECTION
+             User-curated video playlists
+             ==================================================================== -->
+        <section class="playlists" id="playlists">
+            <div class="section-header reveal">
+                <h2 class="section-title" id="playlists-title">Playlists</h2>
+                <p class="section-subtitle">Video Collections • A definitive journey through Metallica's legacy</p>
+            </div>
+            <div class="playlists-grid" id="playlistsGrid"></div>
+            
+            <!-- Playlist Viewer (Hidden by default, shown when playlist is opened) -->
+            <div class="playlist-viewer" id="playlistViewer" style="display: none;">
+                <div class="playlist-viewer-header">
+                    <button class="back-to-playlists" onclick="closePlaylistViewer()">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/>
+                        </svg>
+                        Back to Playlists
+                    </button>
+
+                    <h3 class="playlist-viewer-title" id="playlistViewerTitle"></h3>
+
+                    <div class="playlist-select">
+                        <select class="playlist-selector" id="playlistSelector" onchange="switchPlaylist(this.value)">
+                            <option value="">Select a playlist...</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="playlist-videos" id="playlistVideos"></div>
+                <div class="pagination" id="playlistPagination"></div>
+            </div>
+        </section>
+
+        <!-- ====================================================================
+             POWER PERFORMANCE SECTION
+             Statistics and metrics display
+             ==================================================================== -->
+        <section class="statistics" id="statistics">
+            <div class="section-header reveal">
+                <h2 class="section-title" id="power-title">Power Performance</h2>
+            </div>
+            <div class="stats-grid" id="statsGrid"></div>
+        </section>
+
+        <!-- ====================================================================
+             FEATURED TRACK SECTION
+             Highlighted video content
+             ==================================================================== -->
+        <section class="featured" id="featured">
+            <div class="section-header reveal">
+                <h2 class="section-title" id="featured-title">Featured Track</h2>
+            </div>
+            <div class="featured-content reveal">
+                <div class="featured-video">
+                    <iframe id="featuredIframe" src="" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+                <div class="featured-info">
+                    <span class="featured-badge">Top Pick</span>
+                    <h3 class="featured-title" id="featuredTitle">Loading...</h3>
+                    <p class="featured-description">Explore the most electrifying live performances and official music videos from Metallica. Every moment is a piece of heavy metal history.</p>
+                    <div class="featured-stats">
+                        <div class="featured-stat">
+                            <div class="featured-stat-value" id="featuredViews">-</div>
+                            <div class="featured-stat-label">Views</div>
+                        </div>
+                        <div class="featured-stat">
+                            <div class="featured-stat-value" id="featuredDuration">-</div>
+                            <div class="featured-stat-label">Duration</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ====================================================================
+             TOUR SECTION
+             Tour dates and locations (links to official Metallica tour page)
+             ==================================================================== -->
+        <section class="tour" id="tour">
+            <div class="section-header reveal">
+                <h2 class="section-title" id="tour-title">Tour</h2>
+            </div>
+            <div class="tour-list" id="tourList"></div>
+        </section>
+    </main>
+
+    <!-- ========================================================================
+         FOOTER
+         Site footer with navigation links and social media
+         ======================================================================== -->
+    <footer class="footer" role="contentinfo" aria-label="Site footer">
+        <div class="footer-content">
+            <!-- Brand Section -->
+            <div class="footer-brand">
+                <div class="footer-logo">METALLICA</div>
+                <p class="footer-tagline">The Black Archive Fan Experience</p>
+            </div>
+            
+            <!-- Footer Navigation Links -->
+            <ul class="footer-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#the-pit">Videos</a></li>
+                <li><a href="#playlists">Playlists</a></li>
+                <li><a href="#statistics">Power Performance</a></li>
+                <li><a href="#featured">Featured Track</a></li>
+                <li><a href="#tour">Tour</a></li>
+            </ul>
+            
+            <!-- Social Media Links -->
+            <div class="footer-social">
+                <a href="https://www.youtube.com/@metallica" target="_blank" class="social-link">
+                    <svg viewBox="0 0 24 24"><path d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z"/></svg>
+                </a>
+                <a href="https://www.instagram.com/metallica" target="_blank" class="social-link">
+                    <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                </a>
+                <a href="https://twitter.com/metallica" target="_blank" class="social-link">
+                    <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                </a>
+                <a href="https://www.metallica.com" target="_blank" class="social-link">
+                    <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+                </a>
+            </div>
+        </div>
+        
+        <!-- Copyright Notice -->
+        <div class="footer-bottom">
+            <p>&copy; 2025 The Black Archive. Created with passion for Metallica. All rights reserved to Metallica.</p>
+        </div>
+    </footer>
+
+    <!-- ========================================================================
+         VIDEO MODAL
+         Full-screen modal for video playback
+         ======================================================================== -->
+    <div class="modal" id="videoModal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-describedby="modal-desc">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose" aria-label="Close video modal"></button>
+            <div class="modal-video">
+                <iframe id="modalIframe" src="" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+            <div class="modal-info">
+                <h3 class="modal-title" id="modalTitle"></h3>
+                <p class="modal-meta" id="modalMeta"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========================================================================
+         ADD TO PLAYLIST MODAL
+         Modal for selecting playlists to add videos to
+         ======================================================================== -->
+    <div class="modal" id="playlistModal" role="dialog" aria-modal="true" aria-labelledby="playlist-modal-title">
+        <div class="modal-content playlist-modal-content">
+            <button class="modal-close" id="playlistModalClose" aria-label="Close playlist modal"></button>
+            <h3 class="modal-title" id="playlist-modal-title">Save to Playlist</h3>
+            <p class="modal-description" id="playlist-modal-description">Select playlists to add this video to:</p>
+            <div class="playlist-selection-list" id="playlistSelectionList">
+                <!-- Playlist options will be populated by JavaScript -->
+            </div>
+            <div class="modal-actions">
+                <button class="btn btn-secondary" id="cancelPlaylistBtn">Cancel</button>
+                <button class="btn btn-primary" id="savePlaylistBtn">Save</button>
+            </div>
+        </div>
+    </div>
+
+    <button class="back-to-top" type="button" aria-label="Back to top">↑ Top</button>
+
+    <!-- Main JavaScript File -->
+    <script src="js/main.js"></script>
+    <script src="js/playlist-scroll.js"></script>
+    <script src="js/search.js"></script>
+
+</body>
+</html>

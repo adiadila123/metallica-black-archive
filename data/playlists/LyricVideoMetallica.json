@@ -1,0 +1,20 @@
+{
+  "name": "Lyric Video Metallica",
+  "description": "Lyric videos for the songs from the album Load (album year: 1996).",
+  "thumbnail": "https://i.ytimg.com/vi/VY0YYXywJ0k/hqdefault.jpg",
+  "videos": [
+    { "title": "Metallica: 2 x 4 (Lyric Video)", "id": "VY0YYXywJ0k", "duration": 328, "year": 1996 },
+    { "title": "Metallica: Ain't My Bitch (Lyric Video)", "id": "4dLNm973lhE", "duration": 304, "year": 1996 },
+    { "title": "Metallica: The House Jack Built (Lyric Video)", "id": "s3ll3QCJrt0", "duration": 399, "year": 1996 },
+    { "title": "Metallica: Until It Sleeps (Lyric Video)", "id": "XnenxQ6_xPU", "duration": 270, "year": 1996 },
+    { "title": "Metallica: King Nothing (Lyric Video)", "id": "NC755KNtOD0", "duration": 328, "year": 1996 },
+    { "title": "Metallica: Bleeding Me (Lyric Video)", "id": "1z2w5xJ80cQ", "duration": 498, "year": 1996 },
+    { "title": "Metallica: Cure (Lyric Video)", "id": "fmgkrhA_ObI", "duration": 294, "year": 1996 },
+    { "title": "Metallica: Poor Twisted Me (Lyric Video)", "id": "nXyDagalI3U", "duration": 240, "year": 1996 },
+    { "title": "Metallica: Wasting My Hate (Lyric Video)", "id": "abuWJOwGWNo", "duration": 237, "year": 1996 },
+    { "title": "Metallica: Mama Said (Lyric Video)", "id": "B1WOTq4LmnA", "duration": 320, "year": 1996 },
+    { "title": "Metallica: Thorn Within (Lyric Video)", "id": "chuCBmiONLg", "duration": 352, "year": 1996 },
+    { "title": "Metallica: Ronnie (Lyric Video)", "id": "HvvwrdzMwv8", "duration": 317, "year": 1996 },
+    { "title": "Metallica: The Outlaw Torn (Lyric Video)", "id": "TiRyJWMnk8o", "duration": 644, "year": 1996 }
+  ]
+}

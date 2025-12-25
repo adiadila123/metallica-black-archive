@@ -1,0 +1,31 @@
+{
+  "name": "2025 Tour Videos",
+  "description": "Playlist with YouTube videos from the 2025 tour.",
+  "thumbnail": "https://img.youtube.com/vi/_UsT_UywHE0/maxresdefault.jpg",
+  "videos": [
+    { "title": "Tour Video 1", "id": "_UsT_UywHE0", "duration": 240, "year": 2025 },
+    { "title": "Tour Video 2", "id": "IjiwNx8pX_4", "duration": 220, "year": 2025 },
+    { "title": "Tour Video 3", "id": "MgNj2lktu-I", "duration": 195, "year": 2025 },
+    { "title": "Tour Video 4", "id": "wL1AkryaLp8", "duration": 310, "year": 2025 },
+    { "title": "Tour Video 5", "id": "aAYAUhfpQn4", "duration": 275, "year": 2025 },
+    { "title": "Tour Video 6", "id": "J6ZDNCBZ-T8", "duration": 285, "year": 2025 },
+    { "title": "Tour Video 7", "id": "Q14ugl4bgPc", "duration": 255, "year": 2025 },
+    { "title": "Tour Video 8", "id": "Z-N_vXKZvBE", "duration": 320, "year": 2025 },
+    { "title": "Tour Video 9", "id": "QsnpcrtEIGw", "duration": 290, "year": 2025 },
+    { "title": "Tour Video 10", "id": "1ZQBgP9tylE", "duration": 315, "year": 2025 },
+    { "title": "Tour Video 11", "id": "miv2R-ZXqQk", "duration": 235, "year": 2025 },
+    { "title": "Tour Video 12", "id": "9CeuITCOG78", "duration": 340, "year": 2025 },
+    { "title": "Tour Video 13", "id": "XDXH2btvfV0", "duration": 295, "year": 2025 },
+    { "title": "Tour Video 14", "id": "-WuxagW1EUM", "duration": 265, "year": 2025 },
+    { "title": "Tour Video 15", "id": "EjZ78_2G164", "duration": 350, "year": 2025 },
+    { "title": "Tour Video 16", "id": "SvtyR-tLiRI", "duration": 275, "year": 2025 },
+    { "title": "Tour Video 17", "id": "srpl6oUM5u0", "duration": 310, "year": 2025 },
+    { "title": "Tour Video 18", "id": "muHpkoml9j4", "duration": 285, "year": 2025 },
+    { "title": "Tour Video 19", "id": "zTK9AoInfeg", "duration": 245, "year": 2025 },
+    { "title": "Tour Video 20", "id": "btys7lcoVP4", "duration": 330, "year": 2025 },
+    { "title": "Tour Video 21", "id": "n8sTPbss4bc", "duration": 300, "year": 2025 },
+    { "title": "Tour Video 22", "id": "HzAQ3_NCho8", "duration": 270, "year": 2025 },
+    { "title": "Tour Video 23", "id": "fuojtPPpsLg", "duration": 325, "year": 2025 },
+    { "title": "Tour Video 24", "id": "x9J0JaN_iDM", "duration": 290, "year": 2025 }
+  ]
+}

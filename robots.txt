@@ -1,0 +1,9 @@
+# Robots.txt for Metallica Black Archive
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://metallica-black-archive.space.minimax.io/sitemap.xml
+
+# Crawl delay
+Crawl-delay: 10

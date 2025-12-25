@@ -1,0 +1,55 @@
+{
+  "name": "S&M2",
+  "description": "Playlist with videos of the S&M2 concerts (San Francisco Symphony, 2019).",
+  "thumbnail": "https://cdn.media.amplience.net/i/metallica/sm2_cover?fmt=auto",
+  "videos": [
+    {
+      "title": "Metallica & San Francisco Symphony: S&M2 Trailer",
+      "id": "yRCLe6_kBRc",
+      "duration": 224,
+      "year": 2019
+    },
+    {
+      "title": "Metallica & San Francisco Symphony: All Within My Hands (Live)",
+      "id": "EcG-htmIZR0",
+      "duration": 383,
+      "year": 2019
+    },
+    {
+      "title": "Metallica & San Francisco Symphony: Nothing Else Matters (Live)",
+      "id": "JhWfrtIPZjk",
+      "duration": 389,
+      "year": 2019
+    },
+    {
+      "title": "Metallica & San Francisco Symphony: Moth Into Flame (Live)",
+      "id": "Q0SU8vxBpc8",
+      "duration": 375,
+      "year": 2019
+    },
+    {
+      "title": "Metallica & San Francisco Symphony: For Whom the Bell Tolls (Live)",
+      "id": "0m6smR-M2qg",
+      "duration": 283,
+      "year": 2019
+    },
+    {
+      "title": "Metallica: S&M2 Deluxe Box Set Unboxing Video",
+      "id": "8BsZGvO7IR8",
+      "duration": 287,
+      "year": 2019
+    },
+    {
+      "title": "Metallica & San Francisco Symphony: No Leaf Clover (Live)",
+      "id": "XbKwfvG0aA0",
+      "duration": 329,
+      "year": 2019
+    },
+    {
+      "title": "Metallica: S&M2 Tuning Room (San Francisco, CA - September 6 & 8, 2019)",
+      "id": "heUZzYbTlBk",
+      "duration": 1967,
+      "year": 2019
+    }
+  ]
+}
